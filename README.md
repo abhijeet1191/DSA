@@ -11,4 +11,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3875-construct-uniform-parity-array-i](https://github.com/abhijeet1191/DSA/tree/master/3875-construct-uniform-parity-array-i) |
+## Hash Table
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/abhijeet1191/DSA/tree/master/0242-valid-anagram) |
+## String
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/abhijeet1191/DSA/tree/master/0242-valid-anagram) |
+## Sorting
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/abhijeet1191/DSA/tree/master/0242-valid-anagram) |
 <!---LeetCode Topics End-->
