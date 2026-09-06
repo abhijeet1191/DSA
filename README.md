@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0238-product-of-array-except-self](https://github.com/abhijeet1191/DSA/tree/master/0238-product-of-array-except-self) |
 | [3875-construct-uniform-parity-array-i](https://github.com/abhijeet1191/DSA/tree/master/3875-construct-uniform-parity-array-i) |
 ## Math
 |  |
@@ -23,4 +24,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/abhijeet1191/DSA/tree/master/0242-valid-anagram) |
+## Prefix Sum
+|  |
+| ------- |
+| [0238-product-of-array-except-self](https://github.com/abhijeet1191/DSA/tree/master/0238-product-of-array-except-self) |
 <!---LeetCode Topics End-->
