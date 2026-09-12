@@ -10,6 +10,9 @@ class Solution:
         n = len(nums)
 
         k = k % n
+        # 1. Reverse complete array
         nums.reverse()
+        # 2. Reverse first k elements
         nums[:k] = reversed(nums[:k])
+        # 3. Reverse remaining elements
         nums[k:] = reversed(nums[k:])    
