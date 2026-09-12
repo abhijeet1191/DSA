@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/abhijeet1191/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0053-maximum-subarray](https://github.com/abhijeet1191/DSA/tree/master/0053-maximum-subarray) |
+| [0189-rotate-array](https://github.com/abhijeet1191/DSA/tree/master/0189-rotate-array) |
 | [0238-product-of-array-except-self](https://github.com/abhijeet1191/DSA/tree/master/0238-product-of-array-except-self) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/abhijeet1191/DSA/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/abhijeet1191/DSA/tree/master/1838-frequency-of-the-most-frequent-element) |
@@ -17,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/abhijeet1191/DSA/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/abhijeet1191/DSA/tree/master/0009-palindrome-number) |
+| [0189-rotate-array](https://github.com/abhijeet1191/DSA/tree/master/0189-rotate-array) |
 | [0509-fibonacci-number](https://github.com/abhijeet1191/DSA/tree/master/0509-fibonacci-number) |
 | [3871-count-commas-in-range-ii](https://github.com/abhijeet1191/DSA/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/abhijeet1191/DSA/tree/master/3875-construct-uniform-parity-array-i) |
@@ -53,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/abhijeet1191/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0125-valid-palindrome](https://github.com/abhijeet1191/DSA/tree/master/0125-valid-palindrome) |
+| [0189-rotate-array](https://github.com/abhijeet1191/DSA/tree/master/0189-rotate-array) |
 ## Recursion
 |  |
 | ------- |
