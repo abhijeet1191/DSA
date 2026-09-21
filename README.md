@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/abhijeet1191/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0053-maximum-subarray](https://github.com/abhijeet1191/DSA/tree/master/0053-maximum-subarray) |
 | [0136-single-number](https://github.com/abhijeet1191/DSA/tree/master/0136-single-number) |
+| [0169-majority-element](https://github.com/abhijeet1191/DSA/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/abhijeet1191/DSA/tree/master/0189-rotate-array) |
 | [0238-product-of-array-except-self](https://github.com/abhijeet1191/DSA/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/abhijeet1191/DSA/tree/master/0283-move-zeroes) |
@@ -29,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/abhijeet1191/DSA/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/abhijeet1191/DSA/tree/master/0242-valid-anagram) |
 ## String
 |  |
@@ -38,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/abhijeet1191/DSA/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/abhijeet1191/DSA/tree/master/0242-valid-anagram) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/abhijeet1191/DSA/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/abhijeet1191/DSA/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
@@ -50,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/abhijeet1191/DSA/tree/master/0053-maximum-subarray) |
+| [0169-majority-element](https://github.com/abhijeet1191/DSA/tree/master/0169-majority-element) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -88,4 +92,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0136-single-number](https://github.com/abhijeet1191/DSA/tree/master/0136-single-number) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/abhijeet1191/DSA/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/abhijeet1191/DSA/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
