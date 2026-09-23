@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/abhijeet1191/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0048-rotate-image](https://github.com/abhijeet1191/DSA/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/abhijeet1191/DSA/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/abhijeet1191/DSA/tree/master/0054-spiral-matrix) |
 | [0118-pascals-triangle](https://github.com/abhijeet1191/DSA/tree/master/0118-pascals-triangle) |
@@ -27,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/abhijeet1191/DSA/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/abhijeet1191/DSA/tree/master/0009-palindrome-number) |
+| [0048-rotate-image](https://github.com/abhijeet1191/DSA/tree/master/0048-rotate-image) |
 | [0189-rotate-array](https://github.com/abhijeet1191/DSA/tree/master/0189-rotate-array) |
 | [0509-fibonacci-number](https://github.com/abhijeet1191/DSA/tree/master/0509-fibonacci-number) |
 | [3871-count-commas-in-range-ii](https://github.com/abhijeet1191/DSA/tree/master/3871-count-commas-in-range-ii) |
@@ -115,5 +117,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/abhijeet1191/DSA/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/abhijeet1191/DSA/tree/master/0054-spiral-matrix) |
 <!---LeetCode Topics End-->
